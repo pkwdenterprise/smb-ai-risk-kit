@@ -13,7 +13,7 @@ Early development. Nothing here is ready for production use.
 | Part | State |
 |---|---|
 | Fictional case study: [Juniper & Pike](docs/scenario.md) | Drafted |
-| [Risk assessment](assessments/juniper-pike/01-risk-statements.md) of the case study | In progress: first risk drafted |
+| [Risk assessment](assessments/juniper-pike/01-risk-statements.md) of the case study | In progress: two risks drafted |
 | Tool permission policy | Planned |
 | Data loss checks | Planned |
 | Audit logging | Planned |
