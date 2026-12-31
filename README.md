@@ -14,6 +14,7 @@ Early development. Nothing here is ready for production use.
 |---|---|
 | Fictional case study: [Juniper & Pike](docs/scenario.md) | Drafted |
 | [Risk assessment](assessments/juniper-pike/01-risk-statements.md) of the case study | In progress: three risks drafted |
+| [Roles and off switch](assessments/juniper-pike/02-roles-and-off-switch.md) | Drafted; switch not built |
 | Tool permission policy | Planned |
 | Data loss checks | Planned |
 | Audit logging | Planned |
